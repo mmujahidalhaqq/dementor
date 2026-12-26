@@ -1,6 +1,6 @@
 # deMentor
 
-Draft website for deMentor: check how ready you are for a master's, then close the gap with a mentor who has been there.
+Draft website for deMentor: someone who has been there, beside you through campus, a first job, a master's or a move abroad.
 
 Open `index.html` in a browser, or serve the folder with any static host. There is no build step.
 
