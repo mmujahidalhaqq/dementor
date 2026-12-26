@@ -8,6 +8,7 @@ Open `index.html` in a browser, or serve the folder with any static host. There 
 |---|---|
 | Home | `#home` |
 | Readiness check | `#check` |
+| First assessment | `#start` |
 | Programmes | `#programmes` |
 | Mentors | `#mentors` |
 | Campus | `#campus` |
